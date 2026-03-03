@@ -1,0 +1,19 @@
+body{
+    background-color: darkslategrey;
+    width: 10;
+}
+h1{
+    
+    color: aliceblue;
+}
+h2{
+    background-color: darkgoldenrod;
+    border-style: solid;
+    border-color: darkgoldenrod;
+}
+.skills{
+    color: red;
+}
+.dias{
+    color: yellow;
+}
